@@ -1,0 +1,20 @@
+# Developer log one
+
+# what i did
+I finished the schematic and placed the components on the pcb!
+
+<img width="272" height="194" alt="image" src="https://github.com/user-attachments/assets/4759564d-ada5-45cd-9bd8-e42964a99ef2" />
+<img width="313" height="112" alt="image" src="https://github.com/user-attachments/assets/f57016f3-842e-40bf-8222-0f492be7d678" />
+
+
+i might add more keys though!
+
+
+# what i will do next:
+
+Finish the pcb!
+
+# Notes:
+it was really hard to figure out the right way to do the matrix lol
+
+
