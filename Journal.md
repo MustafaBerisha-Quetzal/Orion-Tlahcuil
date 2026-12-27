@@ -1,6 +1,6 @@
 # Developer log one
 
-# what i did
+# what i did:
 I finished the schematic and placed the components on the pcb!
 
 <img width="272" height="194" alt="image" src="https://github.com/user-attachments/assets/4759564d-ada5-45cd-9bd8-e42964a99ef2" />
@@ -17,4 +17,25 @@ Finish the pcb!
 # Notes:
 it was really hard to figure out the right way to do the matrix lol
 
+
+# Developer log two
+
+# What i did:
+
+I finished the pcb!
+
+<img width="427" height="194" alt="image" src="https://github.com/user-attachments/assets/eea6990b-9ac7-468a-a3ae-253a95647dac" />
+
+
+it was pretty easy to do the routing! i might add some silkscreen later also.
+
+
+# What i will do next:
+
+I will finish the case
+
+
+# Notes:
+
+the routing from the 5v USB to the 3V reg is really long, i hope it wont do to much noise
 
