@@ -39,3 +39,26 @@ I will finish the case
 
 the routing from the 5v USB to the 3V reg is really long, i hope it wont do to much noise
 
+# Developer log three
+
+# what i did:
+
+I finished the case! i really like how it looks.
+
+<img width="365" height="242" alt="image" src="https://github.com/user-attachments/assets/30991514-83f0-4b11-a174-9ba0dfd12426" />
+
+
+the colors look weird but the pcb wont be that bright blue irl!
+
+also the screen in the top right is rendered a bit weird too, 
+
+i also finished a zine!
+
+<img width="1414" height="2000" alt="Your paragraphtext" src="https://github.com/user-attachments/assets/56bc09da-bd32-497c-8615-893e4e072e98" />
+
+i tried to make it more simple!
+
+# note:
+this will be the last developer log since it only took 5 hours to make!
+ty for reading!
+
